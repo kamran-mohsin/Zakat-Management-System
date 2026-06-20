@@ -1,2 +1,41 @@
-# Zakat-Management-System
+# 🕌 Zakat Management System
+
+![Java](https://img.shields.io/badge/Java-11-orange)
+![JavaFX](https://img.shields.io/badge/JavaFX-11-blue)
+![GitHub](https://img.shields.io/badge/GitHub-Public-green)
+
+## 📋 About
 Professional Zakat Management System built with JavaFX
+and Object Oriented Programming principles.
+
+## ✨ Features
+- 🔐 User Login System (Admin/Viewer)
+- 👥 Donor Management
+- 🤝 Recipient Management
+- 💰 Zakat Collection & Distribution
+- 📊 Reports & Charts
+- 💾 Backup & Restore
+- 📁 File Handling
+
+## 🛠️ Technologies Used
+- Java 11+
+- JavaFX
+- OOP Principles
+- File Handling
+- Git & GitHub
+
+## 🚀 How to Run
+1. Clone the repository
+2. Open in IntelliJ IDEA
+3. Run ZakatManagementSystemFull.java
+4. Login credentials:
+   - Email: admin@comsats.edu.pk
+   - Password: 12345
+
+## 👨‍💻 Developer
+- **Name:** Kamran Mohsin
+- **University:** COMSATS
+- **GitHub:** github.com/kamran-mohsin
+
+## 📞 Contact
+- GitHub: [@kamran-mohsin](https://github.com/kamran-mohsin)
