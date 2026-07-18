@@ -34,8 +34,8 @@ and Object Oriented Programming principles.
 
 ## 👨‍💻 Developer
 - **Name:** Kamran Mohsin
-- **University:** COMSATS
+- **University:** Comsaats University Islamabad(Sahiwal Campus)
 - **GitHub:** github.com/kamran-mohsin
 
 ## 📞 Contact
-- GitHub: [@kamran-mohsin](https://github.com/kamran-mohsin)
+- GitHub: [@kamrangogera20@gmail.com](https://github.com/kamran-mohsin)
