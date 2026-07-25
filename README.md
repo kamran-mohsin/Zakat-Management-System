@@ -5,6 +5,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-Public-green)
 <br>
 📋 About
+<br>
 Professional Zakat Management System built with JavaFX
 and Object Oriented Programming principles.
 <br>
