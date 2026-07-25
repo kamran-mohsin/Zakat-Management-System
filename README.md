@@ -3,11 +3,9 @@
 ![Java](https://img.shields.io/badge/Java-11-orange)
 ![JavaFX](https://img.shields.io/badge/JavaFX-11-blue)
 ![GitHub](https://img.shields.io/badge/GitHub-Public-green)
-
 ## 📋 About
 Professional Zakat Management System built with JavaFX
 and Object Oriented Programming principles.
-
 ## ✨ Features
 - 🔐 User Login System (Admin/Viewer)
 - 👥 Donor Management
