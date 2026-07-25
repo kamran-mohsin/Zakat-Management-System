@@ -11,11 +11,17 @@ and Object Oriented Programming principles.
 <br>
    <h1>✨ Features</h1>
 - 🔐 User Login System (Admin/Viewer)
+<br>
 - 👥 Donor Management
+<br>
 - 🤝 Recipient Management
+<br>
 - 💰 Zakat Collection & Distribution
+<br>
 - 📊 Reports & Charts
+<br>
 - 💾 Backup & Restore
+<br>
 - 📁 File Handling
 
 ## 🛠️ Technologies Used
